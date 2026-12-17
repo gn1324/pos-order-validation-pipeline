@@ -1,0 +1,5 @@
+data_set,check_mode,rows_in,median_load_ms,bad_caught,bad_let_through,bad_pct_of_rows
+d180,CHECKED,466675,6119,4676,0,1.00
+d180,NOCHECK,466675,2138,0,4676,1.00
+d30,CHECKED,19490,2502,204,0,1.05
+d30,NOCHECK,19490,1457,0,204,1.05
